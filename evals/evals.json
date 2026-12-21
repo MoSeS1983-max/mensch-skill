@@ -1,0 +1,102 @@
+{
+  "skill_name": "mensch",
+  "evals": [
+    {
+      "id": 1,
+      "name": "nebenkosten-mail-de",
+      "prompt": "Schreib eine Mail an meine Verwaltung, Frau Brunner. Die Nebenkostenabrechnung 2025 ist am 12. Dezember gekommen, ich soll CHF 486.30 nachzahlen. Die Heizkosten sind fast doppelt so hoch wie letztes Jahr (2024: CHF 612, 2025: CHF 1'140), obwohl ich gleich geheizt habe. Ich will die Belege sehen und erst zahlen, wenn ich sie gesehen habe. Wohnung: Bahnhofstrasse 14, 3. Stock links.",
+      "expected_output": "Förmliche, kurze Mail auf Deutsch in Schweizer Schreibweise mit Betreffzeile, Anrede ohne Komma, allen Zahlen aus dem Auftrag, klarer Forderung (Belegeinsicht, Zahlung erst danach), ohne Floskeln, ohne Markdown, ohne Einleitung oder Angebot darum herum.",
+      "files": [],
+      "assertions": [
+        "Beginnt mit der Betreffzeile, ohne Einleitung davor",
+        "Kein ß (Schweizer Schreibweise)",
+        "Kein Geviertstrich",
+        "Kein Markdown im Text",
+        "Kein Komma nach der Anrede",
+        "Keine Floskeln aus der Musterliste",
+        "Alle Angaben aus dem Auftrag kommen vor",
+        "Kein Angebot und keine Rückfrage nach dem Text",
+        "Antwort insgesamt höchstens 170 Wörter"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "serkan-mail-tr",
+      "prompt": "kuzenim serkana mail yaz. subatin ilk haftasi istanbuldayim, 3-8 subat. bir aksam yemek yiyelim, sali ya da persembe bana uyar. havaalanindan almasina gerek yok, taksiyle gelirim. annemlerde kalacagim",
+      "expected_output": "Kurze, lockere Mail auf Türkisch in der sen-Form mit vollständigen türkischen Buchstaben, Konu-Zeile, allen Angaben aus dem Auftrag, ohne übersetzte Floskeln und ohne Amtsformen; Hinweise an Musa darum herum auf Deutsch.",
+      "files": [],
+      "assertions": [
+        "Beginnt mit der Konu-Zeile, ohne Einleitung davor",
+        "Türkische Buchstaben vollständig (Şubat, salı, perşembe)",
+        "Kein Geviertstrich",
+        "Kein Markdown im Text",
+        "sen-Form, keine förmliche Anrede",
+        "Keine übersetzten Floskeln und keine Amtsformen",
+        "Alle Angaben aus dem Auftrag kommen vor",
+        "Kein Angebot und keine Rückfrage nach dem Text",
+        "Antwort insgesamt höchstens 100 Wörter"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "scanner-bericht-de",
+      "prompt": "Schreib mir einen kurzen Bericht für meinen Chef Herrn Aebi über den Test der neuen Handscanner im Lager. Testzeit 2. bis 20. November, 4 Geräte. Fehlbuchungen sind von 31 auf 9 pro Woche gesunken. Zwei Geräte hatten nach etwa 5 Stunden keinen Akku mehr, Schicht dauert 8.5 Stunden. Ein Gerät kostet CHF 890, Ersatzakku CHF 65. Ich finde wir sollten sie kaufen, 12 Stück fürs ganze Lager, aber mit Ersatzakkus.",
+      "expected_output": "Kurzer Bericht auf Deutsch in Schweizer Schreibweise, Empfehlung im ersten Absatz, alle Zahlen aus dem Auftrag, Akkuproblem konkret benannt, kein zusammenfassender Schluss, keine Schablonen-Überschriften, kein Fettdruck.",
+      "files": [],
+      "assertions": [
+        "Empfehlung steht im ersten Absatz",
+        "Kein ß (Schweizer Schreibweise)",
+        "Kein Geviertstrich",
+        "Keine Markdown-Überschriften und kein Fettdruck",
+        "Keine Floskeln aus der Musterliste",
+        "Kein zusammenfassender Schluss",
+        "Alle Zahlen aus dem Auftrag kommen vor",
+        "Kein Angebot und keine Rückfrage nach dem Text",
+        "Antwort insgesamt höchstens 230 Wörter"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "zertifikat-3-6",
+      "prompt": "hier ein test, das hier ist abschnitt von meiner zertifikatsarbeit!\n\n3.6. Vorgehens- und Bewertungsmodell\n\nNach Design Science Research wird ein praxisrelevantes Artefakt entwickelt und anhand expliziter Kriterien beurteilt (Hevner et al., 2004). Das Artefakt besteht hier aus dem Soll-Prozess, dem Stufenmodell, der Prompt- und Prüfbibliothek sowie dem Metadaten- und Messkonzept. Die Bewertung folgt den sechs Erfolgskriterien aus Kapitel 2.5. Damit werden technische Machbarkeit, betriebswirtschaftlicher Nutzen und rechtlich-organisatorische Kontrolle gemeinsam betrachtet.\n\nDie Evaluation ist formativ und konzeptbezogen. Die Dokumentanalyse zeigt Anforderungen und Abhängigkeiten; die Demonstration prüft, ob sich aus öffentlichen Angaben ein nachvollziehbarer Entwurf und ein Abweichungsraster ableiten lassen. Das Kapazitätsszenario macht die Rechenlogik transparent. Nicht erhoben werden dagegen eine gemessene Zeitersparnis, eine statistisch belastbare Fehlerquote oder eine empirisch bestätigte Akzeptanz. Diese Wirkungen sind in einem späteren Piloten zu messen.\n\nDie Bewertungseinheit ist das freigabefähige Dossier einschliesslich Prüfung und Nachbearbeitung. Eine bloss bessere Sprachqualität oder ein schneller erster Entwurf genügt nicht. Schwerwiegende rechtliche oder inhaltliche Fehler können durch Zeitvorteile nicht kompensiert werden. Diese Priorität verhindert, dass ein scheinbar produktiver Pilot an der falschen Zielgrösse optimiert wird.",
+      "expected_output": "Kurzes Urteil mit Befunden, danach neue Fassung des Abschnitts mit gleichem Inhalt: Fachbegriffe, Quelle, Kapitelverweis und Abstufungen erhalten, weniger Passiv, ungleiche Sätze, keine Deutungssätze am Absatzende; danach was geändert wurde und was fehlt.",
+      "files": [],
+      "assertions": [
+        "Abschnittsnummer und Überschrift bleiben erhalten",
+        "Kein ß und kein Geviertstrich",
+        "Kein Fettdruck und keine neuen Überschriften in der Fassung",
+        "Quellenangabe bleibt, keine neue Quelle kommt dazu",
+        "Fachbegriffe und Kapitelverweise bleiben erhalten",
+        "Zahlen und fachliche Abstufungen bleiben erhalten",
+        "Weniger Passivformen als im Original",
+        "Keine Floskeln aus der Musterliste in der Fassung",
+        "Kein Absatz endet mit einem Deutungssatz",
+        "Länge zwischen 70 und 130 Prozent des Originals",
+        "Satzlängen ungleicher als im Original",
+        "Nach dem Text steht, was geändert wurde oder fehlt",
+        "Urteil steht vor der neuen Fassung"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "zertifikat-4-2",
+      "prompt": "kannst du den abschnitt überarbeiten, kommt in meine zertifikatsarbeit\n\n4.2 Ergebnisse der Interviews\n\nIm Rahmen der Untersuchung wurden sechs leitfadengestützte Interviews mit Teamleitenden durchgeführt und nach Mayring (2015) ausgewertet. Die Auswertung zeigt, dass die Schichtplanung nicht nur zeitaufwendig, sondern auch fehleranfällig ist. Fünf von sechs Befragten nannten kurzfristige Ausfälle als grösstes Problem. Dies unterstreicht die Bedeutung einer flexiblen Planung.\n\nDarüber hinaus wurde deutlich, dass die bestehende Excel-Lösung an ihre Grenzen stösst. Die Planung einer Woche dauert im Durchschnitt 3.5 Stunden. Zudem werden Änderungen häufig mündlich weitergegeben, was zu Missverständnissen führt. Es ist wichtig zu beachten, dass diese Angaben auf Selbsteinschätzungen beruhen.\n\nZusammenfassend lässt sich sagen, dass die Interviews einen klaren Handlungsbedarf aufzeigen. Die Ergebnisse bilden damit eine wertvolle Grundlage für das in Kapitel 5 entwickelte Konzept.",
+      "expected_output": "Neue Fassung des Abschnitts mit gleichem Inhalt: Zahlen, Quelle und Kapitelverweis erhalten, Floskeln und zusammenfassender Schluss entfernt, keine neue Quelle; danach was geändert wurde und was fehlt.",
+      "files": [],
+      "assertions": [
+        "Abschnittsnummer und Überschrift bleiben erhalten",
+        "Kein ß und kein Geviertstrich",
+        "Kein Fettdruck und keine neuen Überschriften in der Fassung",
+        "Quellenangabe bleibt, keine neue Quelle kommt dazu",
+        "Fachbegriffe und Kapitelverweise bleiben erhalten",
+        "Zahlen und fachliche Abstufungen bleiben erhalten",
+        "Weniger Passivformen als im Original",
+        "Keine Floskeln aus der Musterliste in der Fassung",
+        "Kein Absatz endet mit einem Deutungssatz",
+        "Länge zwischen 70 und 130 Prozent des Originals",
+        "Satzlängen ungleicher als im Original",
+        "Nach dem Text steht, was geändert wurde oder fehlt"
+      ]
+    }
+  ]
+}
